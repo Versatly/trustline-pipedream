@@ -1,0 +1,27 @@
+{
+  "name": "trustline-pipedream",
+  "version": "0.1.0",
+  "description": "Trustline components for Pipedream (source of the PipedreamHQ/pipedream components/trustline PR) with tests.",
+  "scripts": {
+    "test": "node --test test/unit.test.mjs",
+    "test:live": "node --test --test-concurrency=1 test/live.test.mjs",
+    "check": "npm test"
+  },
+  "author": "Versatly Holdings, LLC <pedro@trustline.app>",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@pipedream/platform": "^3.4.0"
+  },
+  "devDependencies": {
+    "nock": "^14.0.17"
+  },
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Versatly/trustline-pipedream.git"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
